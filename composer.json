@@ -28,9 +28,9 @@
     }
   ],
   "require": {
-    "craftcms/cms": "6.0.0-beta.1",
+    "craftcms/cms": "^6.0",
     "phpdocumentor/reflection-docblock": "^5.0.0",
-    "craftcms/yii2-adapter": "6.0.0-beta.1"
+    "craftcms/yii2-adapter": "^6.0"
   },
   "require-dev": {
     "craftcms/ecs": "dev-main",
